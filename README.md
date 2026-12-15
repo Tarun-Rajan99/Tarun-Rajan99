@@ -1,6 +1,8 @@
 # Hi, I'm Tarun Rajan
 
-I hold an **MSc in Statistics (Data Science & Machine Learning)** from **Imperial College London** and a **BSc in Financial Mathematics and Statistics** from the **London School of Economics and Political Science (LSE)**. This portfolio brings together my research and projects, mainly across data science and machine learning, as well as other areas of interest.
+I hold an **MSc in Statistics (Data Science & Machine Learning)** from **Imperial College London** and a **BSc in Financial Mathematics and Statistics** from the **London School of Economics and Political Science (LSE)**. 
+
+This portfolio brings together my research and projects, mainly across data science and machine learning, as well as other areas of interest.
 ## Explore my projects
 
 [Machine Learning & Data Science](#machine-learning--data-science) · [Insurance & Risk Modelling](#insurance--risk-modelling)
