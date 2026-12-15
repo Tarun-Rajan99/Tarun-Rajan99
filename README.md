@@ -23,4 +23,4 @@ This portfolio brings together my research and projects, mainly across data scie
 
 | Project | Overview |
 | --- | --- |
-| [Drone Insurance Pricing](https://github.com/Tarun-Rajan99/drone-insurance-pricing) | Translation of an Excel-based drone insurance rating model into Python, reproducing its calculations and adding fleet-pricing scenarios. |
+| [Drone Insurance Pricing](https://github.com/Tarun-Rajan99/drone-insurance-pricing) | An Excel-based drone insurance rating model translated into Python, with fleet-pricing scenarios. |
